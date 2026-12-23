@@ -11,7 +11,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#071a2b);--ink:light-dark(#0c2136,#eaf4fb);--soft:light-dark(#4d6478,#a3bccf);
@@ -54,9 +54,9 @@ button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer;ba
 @container(max-width:620px){.pt{grid-template-columns:repeat(2,minmax(0,1fr))}.pc2{grid-template-columns:minmax(0,1fr)}.ph i:first-of-type{display:none}.pj button{grid-template-columns:58px minmax(0,1fr) auto}.pj .av{display:none}}
 /* Warm on the phone */
 [data-look=warm] .top.hi{flex-wrap:wrap;position:relative;overflow:hidden;padding-bottom:20px}[data-look=warm] .top.hi>*{position:relative;z-index:1}
-[data-look=warm] .top.hi::after{content:"";position:absolute;right:-34px;bottom:-92px;width:150px;height:150px;border-radius:50%;background:var(--sun)}
+[data-look=warm] .top.hi::after{content:"";position:absolute;right:20px;bottom:-42px;width:84px;height:84px;border-radius:50%;background:var(--sun)}
 .top.hi h2{font-size:22px}.top.hi>div{display:flex;flex-direction:column}.top.hi>div:nth-last-child(2){flex-basis:calc(100% - 90px)}.top.hi>div p{order:-1}.top .saym{flex:0 0 calc(100% - 104px);font-size:16px;color:#fff;line-height:1.35}
-[data-look=warm] .job.a{grid-template-columns:62px 34px minmax(0,1fr) auto}
+[data-look=warm] .job.a{grid-template-columns:72px 34px minmax(0,1fr) auto}
 .keep{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.keep>*{border:1.5px solid var(--line);border-radius:18px;background:var(--card);padding:12px 14px;min-height:88px}.keep b{display:block;font-size:26px;line-height:1.1}.keep button{background:var(--field);border-color:var(--field);color:#fff}.keep .one{grid-column:1/-1}
 .tag.go{background:var(--go);color:var(--goi)}[data-look=warm] .nums{background:var(--card);box-shadow:inset 0 0 0 1.5px var(--line)}[data-look=warm] .wk{background:var(--card);border:1.5px solid var(--line)}
 .stp button{display:flex;gap:12px;align-items:center;width:100%;min-height:50px;border-top:1px solid var(--line);font-weight:600}.stp button:first-of-type{border-top:0}.stp i{width:28px;height:28px;border-radius:9px;border:2px solid var(--soft);flex:none;display:grid;place-items:center;font-style:normal;font-weight:800;color:var(--bg)}.stp [aria-pressed=true] i{background:var(--ok);border-color:var(--ok)}.stp [aria-pressed=true]{color:var(--soft)}
@@ -99,8 +99,8 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke
 .nums b{display:block;font-size:28px;line-height:1.1;font-weight:800}.nums span{font-size:13.5px;color:var(--soft)}
 h3{font-size:17px;font-weight:800;margin-bottom:6px}
 .sec{display:grid;gap:0}
-.job{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:10px;width:100%;padding:12px 0;border-top:1px solid var(--line);align-items:start;min-height:56px}
-.job:first-of-type{border-top:0}.job time{font-weight:800;font-size:15px;line-height:1.4}.job b{display:block;line-height:1.25}
+.job{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:10px;width:100%;padding:12px 0;border-top:1px solid var(--line);align-items:start;min-height:56px}
+.job:first-of-type{border-top:0}.job time{white-space:nowrap;font-weight:800;font-size:15px;line-height:1.4}.job b{display:block;line-height:1.25}
 .tag{display:inline-block;padding:3px 9px;border-radius:9px;font-size:13px;font-weight:700;background:var(--pale);color:var(--blue);white-space:nowrap}
 .tag.ok{background:var(--okbg);color:var(--ok)}.tag.hot{background:var(--hotbg);color:var(--hot)}
 .need{background:var(--hotbg);border-radius:16px;padding:12px 14px;display:grid;gap:8px;width:100%}.need b{color:var(--hot)}
